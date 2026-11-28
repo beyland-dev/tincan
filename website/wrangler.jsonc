@@ -1,4 +1,4 @@
-// tincan.beyland.dev: this folder, served as static assets by a Cloudflare Worker.
+// tincan.beyland.app: this folder, served as static assets by a Cloudflare Worker.
 // Cloudflare builds from the `website` root directory with `npx wrangler deploy`.
 // `name` must match the Worker's name in the Cloudflare dashboard.
 {

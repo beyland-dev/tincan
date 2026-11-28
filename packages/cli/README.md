@@ -5,7 +5,7 @@ background daemon, pairs your iPhone, calls every Tincan command from the termin
 Tincan to AI agents over MCP. No Mac, no jailbreak, no app on the iPhone.
 
 > **Alpha software.** Expect rough edges and breaking changes between 0.x releases. Prefer a window?
-> The [desktop app](https://tincan.beyland.dev/download.html) (`.deb` / AppImage) includes this
+> The [desktop app](https://tincan.beyland.app/download.html) (`.deb` / AppImage) includes this
 > command too.
 
 ## Requirements
@@ -167,7 +167,7 @@ before giving an agent access.
 
 ## Links
 
-- Docs: <https://tincan.beyland.dev/docs.html>
+- Docs: <https://tincan.beyland.app/docs.html>
 - Troubleshooting: <https://github.com/beyland-dev/tincan/blob/main/docs/troubleshooting.md>
 - Source and issues: <https://github.com/beyland-dev/tincan>
 - Security policy: <https://github.com/beyland-dev/tincan/blob/main/SECURITY.md>

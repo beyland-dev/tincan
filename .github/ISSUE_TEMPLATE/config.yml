@@ -4,7 +4,7 @@ contact_links:
     url: https://github.com/beyland-dev/tincan/security/advisories/new
     about: Please report security and privacy problems privately, not as a public issue.
   - name: Documentation and troubleshooting
-    url: https://tincan.beyland.dev/docs.html
+    url: https://tincan.beyland.app/docs.html
     about: Install, pairing, CLI and agent setup, plus common fixes, on one page.
   - name: Troubleshooting guide
     url: https://github.com/beyland-dev/tincan/blob/main/docs/troubleshooting.md
