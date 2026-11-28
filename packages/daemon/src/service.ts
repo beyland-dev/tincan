@@ -29,7 +29,7 @@ export function renderUnit(options: UnitOptions): string {
   );
   return `[Unit]
 Description=Tincan — iPhone messages on Linux
-Documentation=https://tincan.beyland.dev
+Documentation=https://tincan.beyland.app
 After=bluetooth.target dbus.socket
 Wants=bluetooth.target
 # Give up after 3 failed starts in a minute instead of retrying forever.

@@ -7,7 +7,7 @@ A Linux desktop app, with a matching command line and MCP server, that reads and
 
 Tincan runs a small local daemon (a systemd user service) that talks to your paired iPhone over BlueZ's Message Access (MAP), Phone Book Access (PBAP), and Apple Notification Center (ANCS) profiles. Messages are stored locally in an encrypted SQLCipher database with the key in your desktop keyring. A desktop app, the `tincan` CLI, and an MCP server for AI agents all drive the same typed command set.
 
-**Docs:** [tincan.beyland.dev/docs](https://tincan.beyland.dev/docs) covers installing, pairing, the app, the CLI and agent setup on one page.
+**Docs:** [tincan.beyland.app/docs](https://tincan.beyland.app/docs) covers installing, pairing, the app, the CLI and agent setup on one page.
 
 ## What works (and what doesn't)
 
@@ -28,7 +28,7 @@ Bluetooth MAP exposes a narrow slice of Messages on iPhone. Tincan is honest abo
 
 ### Desktop app (recommended)
 
-Download the `.deb` or `.AppImage` (x86_64 or arm64) from [GitHub Releases](https://github.com/beyland-dev/tincan/releases) or [tincan.beyland.dev](https://tincan.beyland.dev/download.html). The `.deb` also installs the `tincan` command.
+Download the `.deb` or `.AppImage` (x86_64 or arm64) from [GitHub Releases](https://github.com/beyland-dev/tincan/releases) or [tincan.beyland.app](https://tincan.beyland.app/download.html). The `.deb` also installs the `tincan` command.
 
 ```sh
 sudo apt install ./Tincan-*.deb

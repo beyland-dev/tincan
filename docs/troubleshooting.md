@@ -100,4 +100,4 @@ next to `tincan.db`. To use the keyring instead, install and unlock GNOME Keyrin
 Conversations you hide from AI agents (right-click ▸ Hide from agents) stay hidden from them, even
 after new messages arrive, until you show them to agents again: Settings ▸ AI agents ▸ Hidden from
 agents lists them. Short-code senders (banks, sign-in codes) are hidden from agents unless
-**Show verification codes to agents** (Full access only) is on. See the [agent docs](https://tincan.beyland.dev/docs.html#agents).
+**Show verification codes to agents** (Full access only) is on. See the [agent docs](https://tincan.beyland.app/docs.html#agents).

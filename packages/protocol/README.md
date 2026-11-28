@@ -3,7 +3,7 @@
 Tincan's wire protocol: the zod entities, the NDJSON envelope, events, error codes and the typed
 **command contracts** that every Tincan surface (desktop app, CLI, MCP server) is generated from.
 
-> Most people want the [Tincan desktop app](https://tincan.beyland.dev/download.html) or the
+> Most people want the [Tincan desktop app](https://tincan.beyland.app/download.html) or the
 > [`@beyland/tincan`](https://www.npmjs.com/package/@beyland/tincan) command line, not this package.
 > It's published as a building block of Tincan and its API may change between 0.x releases.
 
@@ -20,7 +20,7 @@ It has no native or Bluetooth dependencies, so clients can import it anywhere No
 
 ## Links
 
-- Website and docs: <https://tincan.beyland.dev/docs.html>
+- Website and docs: <https://tincan.beyland.app/docs.html>
 - Source, issues and architecture: <https://github.com/beyland-dev/tincan>
   ([docs/architecture.md](https://github.com/beyland-dev/tincan/blob/main/docs/architecture.md))
 - Security policy: <https://github.com/beyland-dev/tincan/blob/main/SECURITY.md>

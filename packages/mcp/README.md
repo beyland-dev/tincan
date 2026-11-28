@@ -3,7 +3,7 @@
 Tincan's [Model Context Protocol](https://modelcontextprotocol.io) server, with tools generated from
 the command contracts. It's what `tincan mcp` runs.
 
-> Most people want the [Tincan desktop app](https://tincan.beyland.dev/download.html) or the
+> Most people want the [Tincan desktop app](https://tincan.beyland.app/download.html) or the
 > [`@beyland/tincan`](https://www.npmjs.com/package/@beyland/tincan) command line, not this package.
 > It's published as a building block of Tincan and its API may change between 0.x releases.
 
@@ -20,11 +20,11 @@ or become agent drafts for the user to send, edit or discard (`agents.send`), an
 the computer for a send delay (`agents.sendDelaySeconds`, 10 s by default) so the user can cancel them; once a message reaches the phone it
 can't be unsent. Sends never block: agents learn the outcome with `draft_get`. Message text, names and contact fields are passed to agents as untrusted data. **Use at your
 own risk:** anyone can text the user, and a message can try to manipulate an agent (prompt
-injection). See the [agent docs](https://tincan.beyland.dev/docs.html#agents).
+injection). See the [agent docs](https://tincan.beyland.app/docs.html#agents).
 
 ## Links
 
-- Website and docs: <https://tincan.beyland.dev/docs.html>
+- Website and docs: <https://tincan.beyland.app/docs.html>
 - Source, issues and architecture: <https://github.com/beyland-dev/tincan>
   ([docs/architecture.md](https://github.com/beyland-dev/tincan/blob/main/docs/architecture.md))
 - Security policy: <https://github.com/beyland-dev/tincan/blob/main/SECURITY.md>
