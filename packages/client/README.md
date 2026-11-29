@@ -24,9 +24,9 @@ is a guardrail for AI agents, not a security boundary.
 ## Links
 
 - Website and docs: <https://tincan.beyland.app/docs.html>
-- Source, issues and architecture: <https://github.com/beyland-dev/tincan>
-  ([docs/architecture.md](https://github.com/beyland-dev/tincan/blob/main/docs/architecture.md))
-- Security policy: <https://github.com/beyland-dev/tincan/blob/main/SECURITY.md>
+- Source, issues and architecture: <https://github.com/beyland-studio/tincan>
+  ([docs/architecture.md](https://github.com/beyland-studio/tincan/blob/main/docs/architecture.md))
+- Security policy: <https://github.com/beyland-studio/tincan/blob/main/SECURITY.md>
 
 ## License
 

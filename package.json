@@ -4,11 +4,11 @@
   "private": true,
   "description": "iPhone messages on Linux over Bluetooth, with an agent-drivable core.",
   "homepage": "https://tincan.beyland.app",
-  "bugs": "https://github.com/beyland-dev/tincan/issues",
+  "bugs": "https://github.com/beyland-studio/tincan/issues",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/beyland-dev/tincan.git"
+    "url": "https://github.com/beyland-studio/tincan.git"
   },
   "type": "module",
   "scripts": {

@@ -162,15 +162,15 @@ actions using other tools you've given it. Tincan marks message text, names and 
 untrusted, hides codes and phone numbers, and keeps sends as drafts for you or behind a send delay,
 but these are guardrails, not guarantees. The agent policy is not a security
 boundary: any process running as your user, including an agent with shell access, can use `tincan`
-as you. Read the [security model](https://github.com/beyland-dev/tincan/blob/main/docs/security.md)
+as you. Read the [security model](https://github.com/beyland-studio/tincan/blob/main/docs/security.md)
 before giving an agent access.
 
 ## Links
 
 - Docs: <https://tincan.beyland.app/docs.html>
-- Troubleshooting: <https://github.com/beyland-dev/tincan/blob/main/docs/troubleshooting.md>
-- Source and issues: <https://github.com/beyland-dev/tincan>
-- Security policy: <https://github.com/beyland-dev/tincan/blob/main/SECURITY.md>
+- Troubleshooting: <https://github.com/beyland-studio/tincan/blob/main/docs/troubleshooting.md>
+- Source and issues: <https://github.com/beyland-studio/tincan>
+- Security policy: <https://github.com/beyland-studio/tincan/blob/main/SECURITY.md>
 
 ## License
 

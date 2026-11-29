@@ -28,7 +28,7 @@ Bluetooth MAP exposes a narrow slice of Messages on iPhone. Tincan is honest abo
 
 ### Desktop app (recommended)
 
-Download the `.deb` or `.AppImage` (x86_64 or arm64) from [GitHub Releases](https://github.com/beyland-dev/tincan/releases) or [tincan.beyland.app](https://tincan.beyland.app/download.html). The `.deb` also installs the `tincan` command.
+Download the `.deb` or `.AppImage` (x86_64 or arm64) from [GitHub Releases](https://github.com/beyland-studio/tincan/releases) or [tincan.beyland.app](https://tincan.beyland.app/download.html). The `.deb` also installs the `tincan` command.
 
 ```sh
 sudo apt install ./Tincan-*.deb
@@ -47,7 +47,7 @@ Every release includes `SHA256SUMS` and GitHub build provenance attestations:
 
 ```sh
 sha256sum --check --ignore-missing SHA256SUMS
-gh attestation verify Tincan-*.AppImage --repo beyland-dev/tincan   # or the .deb
+gh attestation verify Tincan-*.AppImage --repo beyland-studio/tincan   # or the .deb
 ```
 
 ### CLI & daemon via npm
@@ -119,7 +119,7 @@ cargo test --workspace
 
 See [docs/architecture.md](docs/architecture.md), [docs/security.md](docs/security.md), [docs/troubleshooting.md](docs/troubleshooting.md) and [docs/roadmap.md](docs/roadmap.md) for more details.
 
-Tincan is open source under the MIT license so you can inspect, build and fork it, though this repo isn't accepting external pull requests. Bug reports are welcome in [Issues](https://github.com/beyland-dev/tincan/issues). Please report security or privacy vulnerabilities privately as described in [SECURITY.md](SECURITY.md).
+Tincan is open source under the MIT license so you can inspect, build and fork it, though this repo isn't accepting external pull requests. Bug reports are welcome in [Issues](https://github.com/beyland-studio/tincan/issues). Please report security or privacy vulnerabilities privately as described in [SECURITY.md](SECURITY.md).
 
 ## Acknowledgements
 

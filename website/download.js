@@ -2,7 +2,7 @@
 // architecture, the note under them links the other one. Without JavaScript, or if the API is
 // unreachable, every link still opens the releases page.
 
-const REPO = "beyland-dev/tincan";
+const REPO = "beyland-studio/tincan";
 const CACHE_KEY = "tincan-latest-release";
 const CACHE_MS = 10 * 60 * 1000;
 

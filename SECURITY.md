@@ -17,8 +17,8 @@ reproduces on `main` if you can.
 **Please don't open a public issue, discussion or pull request for a security problem.** Report it
 privately through GitHub's **Private Vulnerability Reporting**:
 
-- [Report a vulnerability](https://github.com/beyland-dev/tincan/security/advisories/new) on the
-  Security tab of `beyland-dev/tincan`.
+- [Report a vulnerability](https://github.com/beyland-studio/tincan/security/advisories/new) on the
+  Security tab of `beyland-studio/tincan`.
 
 This is the only reporting channel we monitor for security issues. Please include:
 

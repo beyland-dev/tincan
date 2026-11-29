@@ -14,7 +14,7 @@ body:
         **review the report before pasting it** and remove anything you'd rather not share.
 
         Found a security or privacy vulnerability? Report it privately instead:
-        https://github.com/beyland-dev/tincan/security/advisories/new
+        https://github.com/beyland-studio/tincan/security/advisories/new
   - type: textarea
     id: description
     attributes:

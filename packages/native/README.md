@@ -10,16 +10,16 @@ PBAP, ANCS, bMessage and vCard parsing) and the SQLCipher vault.
 Prebuilt for `linux-x64-gnu` and `linux-arm64-gnu`. Requirements: glibc 2.35+ (Ubuntu 22.04 or
 newer), OpenSSL 3 (`libssl3`), BlueZ 5.64+ with obexd, and Node.js 22.18+.
 
-The API is documented in [docs/native.md](https://github.com/beyland-dev/tincan/blob/main/docs/native.md).
+The API is documented in [docs/native.md](https://github.com/beyland-studio/tincan/blob/main/docs/native.md).
 To build from source, clone the repository and run `pnpm build:native`; run its tests with
 `pnpm --filter @beyland/tincan-native test`.
 
 ## Links
 
 - Website and docs: <https://tincan.beyland.app/docs.html>
-- Source, issues and architecture: <https://github.com/beyland-dev/tincan>
-  ([docs/architecture.md](https://github.com/beyland-dev/tincan/blob/main/docs/architecture.md))
-- Security policy: <https://github.com/beyland-dev/tincan/blob/main/SECURITY.md>
+- Source, issues and architecture: <https://github.com/beyland-studio/tincan>
+  ([docs/architecture.md](https://github.com/beyland-studio/tincan/blob/main/docs/architecture.md))
+- Security policy: <https://github.com/beyland-studio/tincan/blob/main/SECURITY.md>
 
 ## License
 

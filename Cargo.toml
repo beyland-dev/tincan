@@ -11,7 +11,7 @@ edition = "2024"
 # (`<[T]>::as_chunks`, let chains).
 rust-version = "1.89"
 license = "MIT"
-repository = "https://github.com/beyland-dev/tincan"
+repository = "https://github.com/beyland-studio/tincan"
 publish = false
 
 [workspace.dependencies]
