@@ -5,7 +5,7 @@ All notable changes to Tincan are documented in this file. Tincan follows
 
 ## [Unreleased]
 
-## [0.1.3] - 2026-11-28
+## [0.1.4] - 2026-11-28
 
 ### Changed
 
@@ -136,8 +136,8 @@ Apple's iPhone shares only part of Messages over Bluetooth:
 Tincan is alpha software: expect bugs and breaking changes before 1.0, and keep your iPhone as the
 source of truth for your messages.
 
-[Unreleased]: https://github.com/beyland-studio/tincan/compare/v0.1.3...HEAD
-[0.1.3]: https://github.com/beyland-studio/tincan/compare/v0.1.2...v0.1.3
+[Unreleased]: https://github.com/beyland-studio/tincan/compare/v0.1.4...HEAD
+[0.1.4]: https://github.com/beyland-studio/tincan/compare/v0.1.2...v0.1.4
 [0.1.2]: https://github.com/beyland-studio/tincan/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/beyland-studio/tincan/compare/v0.1.0...v0.1.1
 [0.1.0]: https://github.com/beyland-studio/tincan/releases/tag/v0.1.0
