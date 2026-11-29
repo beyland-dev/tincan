@@ -1,6 +1,6 @@
 {
   "name": "@beyland/tincan-core",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "description": "Headless core for Tincan: command registry, agent policy, events, sync and store.",
   "keywords": [
     "imessage",
