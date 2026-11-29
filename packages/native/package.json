@@ -13,12 +13,12 @@
     "vcard"
   ],
   "homepage": "https://tincan.beyland.app",
-  "bugs": "https://github.com/beyland-dev/tincan/issues",
+  "bugs": "https://github.com/beyland-studio/tincan/issues",
   "license": "MIT",
   "author": "Hawk Ticehurst",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/beyland-dev/tincan.git",
+    "url": "git+https://github.com/beyland-studio/tincan.git",
     "directory": "packages/native"
   },
   "files": [
