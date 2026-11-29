@@ -1,6 +1,6 @@
 {
   "name": "@beyland/tincan-desktop",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "private": true,
   "description": "Tincan desktop app: iPhone messages on Linux.",
   "homepage": "https://tincan.beyland.app",
