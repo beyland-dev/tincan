@@ -4,6 +4,8 @@
 // Nothing here can reach the real BlueZ or a phone.
 import assert from "node:assert/strict";
 import { execFile, spawn } from "node:child_process";
+import { existsSync, rmSync } from "node:fs";
+import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { after, afterEach, before, beforeEach, describe, it } from "node:test";
 import { fileURLToPath } from "node:url";
@@ -226,28 +228,36 @@ describe("AncsSession", { skip: skipReason() }, () => {
     });
 
     it("reports a lost link and resubscribes", async () => {
-      const child = runChild(
-        `const s = await AncsSession.start(${JSON.stringify(ADDRESS)}, ${OPTIONS}, onEvent);
-         try {
-           await until(isState("ready"));
-           const later = (kind, from) => (e) => events.indexOf(e) >= from && isState(kind)(e);
-           const lost = await until(later("unavailable", events.length), 10000);
-           out.lost = lost.state;
-           await until(later("ready", events.indexOf(lost)), 10000);
-           out.resubscribed = true;
-         } finally { await s.close(); }`,
-        bus.address,
-      );
-      for (let i = 0; i < 200 && !(await command("state")).notifying; i++) {
-        await new Promise((r) => setTimeout(r, 25));
+      const readyFile = join(tmpdir(), `tincan-ancs-ready-${process.pid}-${Date.now()}`);
+      try {
+        const child = runChild(
+          `const { writeFileSync } = await import("node:fs");
+           const s = await AncsSession.start(${JSON.stringify(ADDRESS)}, ${OPTIONS}, onEvent);
+           try {
+             const ready = await until(isState("ready"));
+             writeFileSync(${JSON.stringify(readyFile)}, "1");
+             const later = (kind, from) => (e) => events.indexOf(e) >= from && isState(kind)(e);
+             const lost = await until(later("unavailable", events.indexOf(ready) + 1), 10000);
+             out.lost = lost.state;
+             await until(later("ready", events.indexOf(lost) + 1), 10000);
+             out.resubscribed = true;
+           } finally { await s.close(); }`,
+          bus.address,
+        );
+        for (let i = 0; i < 200 && !existsSync(readyFile); i++) {
+          await new Promise((r) => setTimeout(r, 25));
+        }
+        assert.equal(existsSync(readyFile), true, "child never reached ready state");
+        await command("disconnect");
+        await new Promise((r) => setTimeout(r, 200));
+        await command("reconnect");
+        const out = await child;
+        assert.equal(out.thrown, undefined, out.thrown?.message);
+        assert.equal(out.lost.code, "NOT_CONNECTED");
+        assert.equal(out.resubscribed, true);
+      } finally {
+        rmSync(readyFile, { force: true });
       }
-      await command("disconnect");
-      await new Promise((r) => setTimeout(r, 200));
-      await command("reconnect");
-      const out = await child;
-      assert.equal(out.thrown, undefined, out.thrown?.message);
-      assert.equal(out.lost.code, "NOT_CONNECTED");
-      assert.equal(out.resubscribed, true);
     });
   });
 });
